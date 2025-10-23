@@ -1,0 +1,42 @@
+body{
+    background-color:whitesmoke !important;
+}
+
+.header h1{
+    font-size: 34px;
+    color: #E21E24;
+    text-align: center;   
+}
+
+.inner-card{
+    padding: 100px 0px;
+}
+
+@media screen  and (min-width:1400px){
+    .container {
+        max-width: 1598px !important;
+    }
+    .card-img{
+        padding: 20px 40px;
+    }
+}
+.item-1{
+    position: relative;
+}
+.detail {
+    position: absolute;
+    top: 10%;
+    right: -156px;
+    display: inline-block;
+    text-align: center;
+    background-color: white;
+    margin: 0px 55px;
+    border-radius: 12px;
+    left: 200px;
+}
+.detail-head2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
